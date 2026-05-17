@@ -1,0 +1,8 @@
+torch
+torchvision
+torchaudio
+numpy==1.26.4
+pandas
+matplotlib
+scikit-learn
+tqdm
